@@ -1,0 +1,40 @@
+RMPickerViewController contains two buttons whose titles can be localized. You can assign a localized title for every one of the three buttons in the following way:
+```
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+    [RMPickerViewController setLocalizedTitleForCancelButton:@"Abbrechen"];
+    [RMPickerViewController setLocalizedTitleForSelectButton:@"Auswählen"];
+}
+```
+
+If you want to support multiple localizations you can make use of `NSLocalizedString(...)`.
+
+# Available localizations
+(You are welcome to extend this list)
+
+* English
+  * Cancel -> Cancel
+  * Select -> Select
+* German
+  * Cancel -> Abbrechen
+  * Select -> Auswählen
+* Chinese (Simplified)
+  * Cancel -> 取消
+  * Select -> 选择
+* Chinese (Traditional)
+  * Cancel -> 取消
+  * Select -> 選擇
+* Spanish
+  * Cancel -> Cancelar
+  * Select -> Seleccionar
+* Dutch
+  * Cancel -> Annuleer
+  * Select -> Selecteer
+* Russian
+  * Cancel -> Отменить
+  * Select -> Выбрать
+* Vietnamese
+  * Cancel -> Thoát
+  * Select -> Chọn
+* Swedish
+  * Cancel -> Avbryt
+  * Select -> Välj
