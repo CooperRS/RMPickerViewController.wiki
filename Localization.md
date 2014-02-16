@@ -38,3 +38,6 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
 * Swedish
   * Cancel -> Avbryt
   * Select -> Välj
+* Czech
+  * Cancel -> Zrušit
+  * Select -> Vybrat
