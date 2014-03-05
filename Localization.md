@@ -14,6 +14,9 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
 * English
   * Cancel -> Cancel
   * Select -> Select
+* French
+  * Cancel -> Annuler
+  * Select -> Sélectionner
 * German
   * Cancel -> Abbrechen
   * Select -> Auswählen
