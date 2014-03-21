@@ -44,3 +44,6 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
 * Czech
   * Cancel -> Zrušit
   * Select -> Vybrat
+* Polish
+  * Cancel -> Anuluj
+  * Select -> Wybierz
