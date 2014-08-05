@@ -50,3 +50,6 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
 * Polish
   * Cancel -> Anuluj
   * Select -> Wybierz
+* Danish
+  * Cancel -> Annuller
+  * Select -> Vælg
