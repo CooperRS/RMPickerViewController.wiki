@@ -1,4 +1,6 @@
-Selecting a default value is rather easy. After any show method has been called, the UIPickerView is available through the property `picker` and can be used to select a certain default row. The following code gives an example on how to implement this.
+Selecting a default value is rather easy. After any show method has been called, the UIPickerView is available through the `picker` property and can be used to select a default row. The following code gives an example on how to implement this.
+
+### Example
 
 ```
 RMPickerViewController *pickerVC = [RMPickerViewController pickerController];
