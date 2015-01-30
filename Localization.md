@@ -57,3 +57,6 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
 * Danish
   * Cancel -> Annuller
   * Select -> Vælg
+* Korean
+  * Cancel -> 취소
+  * Select -> 선택
