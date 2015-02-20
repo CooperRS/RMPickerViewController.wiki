@@ -60,3 +60,6 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
 * Korean
   * Cancel -> 취소
   * Select -> 선택
+* Greek
+  * Cancel -> Άκυρο
+  * Select -> Επιλογή
