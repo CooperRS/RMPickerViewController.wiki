@@ -1,3 +1,5 @@
+**Warning: The information on this page is deprecated as of version 1.5.0.**
+
 RMPickerViewController contains two buttons whose titles can be localized. You can assign a localized title for every one of the three buttons in the following way:
 ```objc
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
