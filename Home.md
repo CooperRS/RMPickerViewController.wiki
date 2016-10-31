@@ -9,4 +9,3 @@ RMPickerViewController is an iOS control for selecting something using UIPickerV
 
 ## Further Info
 * [Apps using RMPickerViewController](https://github.com/CooperRS/RMPickerViewController/wiki/Apps-using-RMPickerViewController)
-* [What changed in the latest version of RMPickerViewController](https://github.com/CooperRS/RMPickerViewController/wiki/Changelog)
