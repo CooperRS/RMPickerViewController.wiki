@@ -5,7 +5,7 @@ RMPickerViewController is an iOS control for selecting something UIPickerView in
 ## Tutorials
 * [How to use RMPickerViewController](https://github.com/CooperRS/RMPickerViewController/wiki/Usage)
 * [How to migrate to the most current version of RMPickerViewController](https://github.com/CooperRS/RMPickerViewController/wiki/Migration)
-* [How to select a default value?](https://github.com/CooperRS/RMPickerViewController/wiki/How-to-select-a-default-value)
+* [How to select a default value?](https://github.com/CooperRS/RMPickerViewController/wiki/Default-Values)
 
 ## Further Info
 * [Apps using RMPickerViewController](https://github.com/CooperRS/RMPickerViewController/wiki/Apps-using-RMPickerViewController)
