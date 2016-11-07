@@ -1,6 +1,6 @@
 This page will describe how to migrate from your current version of RMPickerViewController to the latest version of RMPickerViewController.
 
-### Version 2.1.0 (to be release)
+## Version 2.1.0
 The definition of RMAction changed a little bit. Previously it looked like follows:
 
 ```objc
@@ -37,14 +37,14 @@ RMAction *selectAction = [RMAction<UIPickerView *> actionWithTitle:@"Select" sty
 }];
 ```
 
-### Version 2.0.3
+## Version 2.0.3
 No migration required
 
-### Version 2.0.2
+## Version 2.0.2
 No migration required
 
-### Version 2.0.1
+## Version 2.0.1
 No migration required
 
-### Versions prior to version 2.0
+## Versions prior to version 2.0
 These versions are quite old and there shouldn't be anyone still using this version. So I'll skip the migration info here. If you need the migration info, drop me a mail.
