@@ -5,7 +5,7 @@ The first thing you need to do is importing RMPickerViewController in your view 
 
 #### Objective-C
 ```objc
-#import "RMPickerViewController.h"
+#import <RMPickerViewController/RMPickerViewController.h>
 ```
 
 #### Swift
