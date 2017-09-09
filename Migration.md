@@ -1,5 +1,8 @@
 This page will describe how to migrate from your current version of RMPickerViewController to the latest version of RMPickerViewController.
 
+## Version 2.3.0
+No migration required
+
 ## Version 2.2.1
 No migration required
 
